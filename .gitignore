@@ -1,0 +1,58 @@
+# =============================================
+# ROOT .gitignore — Omniversal Healer Project
+# =============================================
+
+# !! NEVER push API keys or passwords !!
+.env
+.env.*
+**/.env
+**/.env.*
+**/backend/.env
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules (huge, install via npm)
+node_modules/
+**/node_modules/
+
+# Archive/large binary files
+*.tar.gz
+*.gz
+*.zip
+*.tar
+*.tgz
+*.pack
+
+# Build output
+dist/
+build/
+.next/
+/out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python cache
+.ruff_cache/
+.cache/
+*.pem
+
+# Credentials
+*token.json*
+*credentials.json*
+memory/test_credentials.md
